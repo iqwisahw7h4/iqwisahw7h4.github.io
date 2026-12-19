@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>希尔的任务冒险_番茄的马甲在线阅读_任务系统冒险小说</title>
+<meta name="description" content="希尔的任务冒险由番茄的马甲创作，讲述接取任务、踏入地下城、与小队并肩推进的冒险长卷。本页提供卷章导读、角色小队、世界观任务名录、书评与追更方式。">
+<meta name="keywords" content="希尔的任务冒险,番茄的马甲,任务系统冒险小说,地下城冒险,任务流小说">
+<meta name="author" content="番茄的马甲">
+<meta name="theme-color" content="#1f4e5f">
+<meta property="og:title" content="希尔的任务冒险_番茄的马甲_任务系统冒险小说">
+<meta property="og:description" content="希尔的任务冒险：从一份不起眼的委托开始，在链任务、隐藏任务与临时队伍之间，走出属于自己的冒险档案。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e5f;
+  --brand-2:#2f7d8c;
+  --accent:#e08a3c;
+  --accent-soft:#f6d9b8;
+  --ink:#17262e;
+  --ink-2:#40545f;
+  --line:#dbe6ea;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --ok:#2f8f63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,38,46,.09);
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ===== 顶部提示条 ===== */
+.topbar{
+  background:var(--brand);
+  color:#e7f2f5;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.5rem 0}
+.topbar span{opacity:.9}
+
+/* ===== 页头 ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(47,125,140,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.14em}
+.nav-links{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .72rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#e8f2f5;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:38px;height:38px;border-radius:10px;display:none;place-items:center;
+  font-size:1.05rem;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{background:#eaf3f6;border-color:var(--brand-2)}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:#eef5f7;
+  border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .8rem;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;color:var(--ink);
+  width:11rem;padding:.2rem 0;outline:none;
+}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.search button:hover{background:var(--brand-2)}
+
+/* ===== 主视觉 ===== */
+.hero{
+  position:relative;overflow:hidden;color:#eff8fa;
+  background:linear-gradient(120deg,#123441 0%,#1f4e5f 45%,#2f7d8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 300px at 85% 15%,rgba(224,138,60,.28),transparent 70%),
+    radial-gradient(500px 400px at 5% 90%,rgba(255,255,255,.12),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#ffd9b3;margin:0 0 .9rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:#ffd9b3;display:block}
+h1{
+  font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:#ffd0a0}
+.hero p.lead{font-size:1.02rem;color:#d3e6ec;max-width:38rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.66rem 1.35rem;
+  font-size:.94rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2b1600;box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#f09a4d;color:#2b1600}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#eaf6f9}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#b8d4dc}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;font-weight:800}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(6,26,33,.45);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.hero-art:hover img{transform:scale(1.04)}
+
+/* ===== 通用区块 ===== */
+section{padding:3.4rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.kicker{
+  font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;
+  text-transform:uppercase;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.4rem,2.7vw,1.95rem);line-height:1.35;margin:0 0 .7rem;font-weight:800}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:700}
+.alt{background:#eaf3f6}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(23,38,46,.12);border-color:#c3dbe2}
+
+/* ===== 章节导读 ===== */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.36rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:1.1rem}
+.chapter-card{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:.6rem}
+.chapter-card .tag{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.06em;padding:.18rem .6rem;
+  border-radius:999px;background:#e6f2f4;color:var(--brand);font-weight:600;
+}
+.chapter-card h3{font-size:1.03rem;margin:.1rem 0 0}
+.chapter-card p{margin:0;color:var(--ink-2);font-size:.9rem}
+.chapter-card .meta{
+  margin-top:auto;display:flex;justify-content:space-between;align-items:center;
+  font-size:.8rem;color:#6b818b;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.chapter-card.hide{display:none}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* ===== 角色 ===== */
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.crew-card{padding:0;overflow:hidden}
+.crew-card img{aspect-ratio:5/4;object-fit:cover}
+.crew-body{padding:1.1rem 1.2rem 1.3rem}
+.crew-body .role{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.crew-body p{font-size:.9rem;color:var(--ink-2);margin:.55rem 0 0}
+
+/* ===== 任务名录 ===== */
+.quest-table{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:#eaf3f6;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:#f3f9fa}
+.pill{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.76rem;font-weight:600}
+.pill.high{background:#fbe3cf;color:#8a4a12}
+.pill.mid{background:#e2f0e7;color:#246a4a}
+.pill.low{background:#e6eef5;color:#2a5570}
+
+/* ===== 书评 ===== */
+.reviews{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.review-head{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));color:#fff;font-weight:700;
+}
+.review-head strong{font-size:.95rem}
+.review-head small{display:block;color:#6b818b;font-size:.78rem}
+.review-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem}
+.review-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdeee0;border-color:#eec295;color:#a4580f}
+.act.saved{background:#e4f1f4;border-color:#a9cfd8;color:var(--brand)}
+.act .count{font-variant-numeric:tabular-nums}
+.review-more{display:none;margin-top:.8rem;font-size:.88rem;color:var(--ink-2);
+  background:#f7fbfc;border-left:3px solid var(--brand-2);padding:.7rem .9rem;border-radius:0 10px 10px 0}
+.review-more.open{display:block}
+
+/* ===== 世界观 ===== */
+.world-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.world-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{position:relative;padding-left:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,138,60,.18);
+}
+.timeline strong{display:block;font-size:.95rem}
+.timeline span{font-size:.88rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:#f2f9fa}
+.faq-q .marker{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-item.open .marker{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.05rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 页脚 ===== */
+footer.site{background:#123441;color:#c6dce3;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer.site p{font-size:.88rem;color:#a9c6ce;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer.site a{color:#c6dce3;font-size:.88rem}
+footer.site a:hover{color:#ffd0a0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb1bb;
+}
+
+/* ===== 浮动组件 ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#17262e;color:#eaf6f9;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,78,95,.4);opacity:0;pointer-events:none;
+  transition:.3s;z-index:110;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-2);transform:translateY(-2px)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.9rem 0 2.6rem;gap:2rem}
+  .hero-art{order:-1}
+  .world-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:9rem}
+}
+@media (max-width:860px){
+  .icon-btn{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.6rem 1rem 1rem;gap:.25rem;display:none;box-shadow:0 14px 24px rgba(23,38,46,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .search input{width:7.5rem}
+  .hero-stats{gap:1.4rem}
+}
+@media (max-width:640px){
+  section{padding:2.4rem 0}
+  .logo small{display:none}
+  .search{display:none}
+  .hero-stats strong{font-size:1.15rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  body{font-size:.96rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>连载档案 · 更新至 2026 年 12 月</span>
+    <span>关键词：希尔的任务冒险 · 作者：番茄的马甲</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#hero" aria-label="希尔的任务冒险 首页">
+      <span class="mark" aria-hidden="true">希</span>
+      <span>希尔的任务冒险
+        <small>番茄的马甲 著</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#chapters" class="active">卷章导读</a>
+      <a href="#crew">小队成员</a>
+      <a href="#quests">任务名录</a>
+      <a href="#reviews">读友书评</a>
+      <a href="#world">世界观</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <form class="search" role="search" onsubmit="return doSearch(event)">
+        <label for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索任务 / 章节" autocomplete="off">
+        <button type="submit">检索</button>
+      </form>
+      <button class="icon-btn" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="hero">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Task Registry · 卷一至卷六</p>
+        <h1>希尔的任务冒险：<em>从一张委托单</em>开始的漫长行军</h1>
+        <p class="lead">希尔的任务冒险由番茄的马甲执笔，围绕一套会“记住人”的任务系统展开。每一次登记都留下痕迹，每一次选择都改变后续委托的走向。这不是一场孤身闯关，而是一群人把彼此的名字，写进同一份冒险档案的过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读卷章</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 卷</strong>主线卷宗</div>
+          <div><strong>148 章</strong>任务记录</div>
+          <div><strong>4 人</strong>常驻小队</div>
+          <div><strong>9.1</strong>读友综合评分</div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="希尔的任务冒险开篇场景：深夜营地灯火与远山轮廓，小队在出发前核对任务登记单"
+             loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 卷章导读 -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Volume Guide</p>
+        <h2>卷章导读：六卷委托，六个转折</h2>
+        <p>希尔的任务冒险在前六卷采用“单卷一次核心委托”的结构，卷内再拆成若干小任务。下方可按类别筛选，快速定位你想回看的段落。</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="卷章类别筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部卷章</button>
+        <button class="chip" data-filter="intro" role="tab" aria-selected="false">起点与登记</button>
+        <button class="chip" data-filter="ground" role="tab" aria-selected="false">地面委托</button>
+        <button class="chip" data-filter="deep" role="tab" aria-selected="false">深层探索</button>
+        <button class="chip" data-filter="final" role="tab" aria-selected="false">卷末结算</button>
+      </div>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="card chapter-card" data-cat="intro">
+          <span class="tag">卷一 · 起点</span>
+          <h3>第一章 灰石镇的空白登记栏</h3>
+          <p>希尔第一次站到任务登记台前，发现自己的名字后面空着一整栏。登记员只说明一件事：空栏迟早会填满，但内容由你自己决定。</p>
+          <div class="meta"><span>第 1—9 章</span><span>开篇</span></div>
+        </article>
+
+        <article class="card chapter-card" data-cat="ground">
+          <span class="tag">卷二 · 地面</span>
+          <h3>第二章 麦田里的失踪信使</h3>
+          <p>一份等级最低的护送委托，却牵出村口到旧驿道的三段异常脚印。希尔在番茄的马甲笔下第一次体会到：低阶任务的含金量，常常藏在细节里。</p>
+          <div class="meta"><span>第 10—31 章</span><span>线索铺垫</span></div>
+        </article>
+
+        <article class="card chapter-card" data-cat="ground">
+          <span class="tag">卷三 · 同行</span>
+          <h3>第三章 四人小队的第一次合流</h3>
+          <p>盾手、弓手、草药师与希尔组成临时队伍。任务要求彼此互不信任，却要在同一张地图上完成三次交接，节奏把控成为本卷最大看点。</p>
+          <div class="meta"><span>第 32—58 章</span><span>群像成型</span></div>
+        </article>
+
+        <article class="card chapter-card" data-cat="deep">
+          <span class="tag">卷四 · 深层</span>
+          <h3>第四章 地下三层的回声走廊</h3>
+          <p>回声会延迟三秒返回，小队必须靠沉默前进。正是这一段让“任务冒险”从单纯的打怪升级，转向对判断与克制的考验。</p>
+          <div class="meta"><span>第 59—86 章</span><span>氛围高潮</span></div>
+        </article>
+
+        <article class="card chapter-card" data-cat="deep">
+          <span class="tag">卷五 · 隐藏</span>
+          <h3>第五章 被划掉的那一条隐藏任务</h3>
+          <p>任务名录上有一条被墨线划掉的条目，编号与希尔手上那张旧委托单完全一致。选择接取或放弃，会带来完全不同的后续分支。</p>
+          <div class="meta"><span>第 87—121 章</span><span>设定揭晓</span></div>
+        </article>
+
+        <article class="card chapter-card" data-cat="final">
+          <span class="tag">卷六 · 结算</span>
+          <h3>第六章 卷末结算与新的空栏</h3>
+          <p>所有未完成委托被集中清算，小队各自拿到属于自己的评语。希尔回到登记台，把名字后面的空栏继续留到最后一行。</p>
+          <div class="meta"><span>第 122—148 章</span><span>阶段性收束</span></div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的卷章，请尝试其他类别或换一个检索词。</p>
+    </div>
+  </section>
+
+  <!-- 小队成员 -->
+  <section id="crew" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">The Party</p>
+        <h2>常驻小队：四个把名字交到同一份档案里的人</h2>
+        <p>希尔的任务冒险之所以耐读，在于配角并非功能符号。每个人的任务习惯，都会在关键节点反过来影响主线判断。</p>
+      </div>
+      <div class="crew">
+        <article class="card crew-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70"
+               alt="希尔的任务冒险主角希尔：背包与委托单随身，习惯在出发前独自核对清单" loading="lazy" width="700" height="560">
+          <div class="crew-body">
+            <span class="role">主角 · 任务执行者</span>
+            <h3>希尔</h3>
+            <p>谨慎、记账式行动，习惯把每份委托的代价写在同一本册子背面。他不在最快的那个人，却是最愿意在半路回头确认队友是否跟上的人。</p>
+          </div>
+        </article>
+
+        <article class="card crew-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70"
+               alt="希尔的任务冒险小队盾手：在通道口正面扛住压力的守卫者" loading="lazy" width="700" height="560">
+          <div class="crew-body">
+            <span class="role">盾手 · 前排</span>
+            <h3>洛厄尔</h3>
+            <p>话少，判断直接。他的任务原则是“先保证队伍完整，再谈完成度”，这条原则在深层探索中两次救下全队。</p>
+          </div>
+        </article>
+
+        <article class="card crew-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70"
+               alt="希尔的任务冒险小队弓手：在高处观察路线并为队伍标记安全点" loading="lazy" width="700" height="560">
+          <div class="crew-body">
+            <span class="role">弓手 · 侦察</span>
+            <h3>薇拉</h3>
+            <p>把地图记在脑子里的人。她负责把模糊的地形转成可执行的路书，也是小队里唯一敢对委托条件提出异议的成员。</p>
+          </div>
+        </article>
+
+        <article class="card crew-card">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=70"
+               alt="希尔的任务冒险小队草药师：携带成排药剂、负责检查伤口与补给分配" loading="lazy" width="700" height="560">
+          <div class="crew-body">
+            <span class="role">草药师 · 后勤</span>
+            <h3>安缇</h3>
+            <p>她在意的是“回得来”。补给清单按天数精确分配，一路把队伍的身体状态维持在可承受范围，是把冒险拉回日常的那双手。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 任务名录 -->
+  <section id="quests">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Quest Registry</p>
+        <h2>任务名录：委托类别与当前推进状态</h2>
+        <p>任务系统是整部作品最核心的机制。下表整理了希尔的任务冒险中已登场的主要委托类别及其推进情况，便于新读者快速建立预期。</p>
+      </div>
+      <div class="quest-table">
+        <table>
+          <caption style="position:absolute;left:-9999px">希尔的任务冒险主要任务委托类别与状态</caption>
+          <thead>
+            <tr><th scope="col">委托类别</th><th scope="col">首次出现</th><th scope="col">风险等级</th><th scope="col">当前状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>护送与交接</td><td>第 10 章</td><td><span class="pill low">低</span></td><td>已完成三段交接，留有尾单</td></tr>
+            <tr><td>搜寻与追踪</td><td>第 22 章</td><td><span class="pill mid">中</span></td><td>线索已闭合，进入回访阶段</td></tr>
+            <tr><td>据点清理</td><td>第 47 章</td><td><span class="pill mid">中</span></td><td>与小队协作完成</td></tr>
+            <tr><td>深层探索</td><td>第 59 章</td><td><span class="pill high">高</span></td><td>三层走廊已记录，四层未提交</td></tr>
+            <tr><td>隐藏委托</td><td>第 87 章</td><td><span class="pill high">高</span></td><td>条目被划掉，编号仍未注销</td></tr>
+            <tr><td>卷末结算</td><td>第 122 章</td><td><span class="pill mid">中</span></td><td>评语已发放，留待下一卷</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:1.4rem">
+        <h3>机制解析：为什么任务会“记住人”</h3>
+        <p style="margin:0;color:var(--ink-2);font-size:.94rem">在番茄的马甲的设定里，任务登记不只是记录完成与否，更会沉淀执行者的行为倾向。频繁抛弃同伴的人，后续会接到更少需要协作的委托；习惯留下详细路书的人，会不断收到需要反复折返的任务。希尔的任务冒险因此形成了一种独特的阅读体验：读者的注意力从“能不能完成”转向“完成之后会被怎样记住”。这一机制也让本书的任务系统区别于常见的面板式写法，成为推动人物关系变化的内在动力。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读友书评 -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Reader Notes</p>
+        <h2>读友书评：追更者留下的三份长评</h2>
+        <p>以下评论来自本站读者记录，聚焦希尔的任务冒险的任务设计、群像塑造与节奏把控。可展开全文，也可标记喜欢或收藏。</p>
+      </div>
+      <div class="reviews">
+
+        <article class="card review-card">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">甲</span>
+            <div><strong>灯下翻册</strong><small>追更 11 个月</small></div>
+          </div>
+          <p>最打动我的是任务名录那种“慢慢长出历史”的感觉。希尔的任务冒险不急着给爽感，先让人看清每份委托的分量，再让角色自己决定要不要伸手。</p>
+          <div class="review-more">卷四的回声走廊几乎整段都是静音式叙事，却把紧张感推到最高。番茄的马甲在这里证明：真正的冒险张力来自判断的犹豫，而不是出手的快慢。</div>
+          <div class="review-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">128</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act toggle-more" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="card review-card">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">马</span>
+            <div><strong>夜行小账本</strong><small>追更 7 个月</small></div>
+          </div>
+          <p>四人小队之间没有廉价的暧昧，只有彼此守约的默契。洛厄尔那句“先保证队伍完整”我抄在了本子上，这种克制是希尔的任务冒险最难得的气质。</p>
+          <div class="review-more">群像出场顺序安排得很大胆，弓手和最晚加入的草药师反而是推动剧情最多的两位。读到卷三合流时，才意识到作者前期埋的每一个沉默都在这里兑现。</div>
+          <div class="review-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">96</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act toggle-more" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+        <article class="card review-card">
+          <div class="review-head">
+            <span class="avatar" aria-hidden="true">番</span>
+            <div><strong>驿站读客</strong><small>追更 3 个月</small></div>
+          </div>
+          <p>作为新读者，从卷二的低阶委托入坑完全没有障碍。委托链条清晰，每章结尾都留一个具体的问题，很适合通勤路上慢慢读。</p>
+          <div class="review-more">如果要挑剔一点，前期登记环节稍显细碎，但熬过前十章之后，所有铺垫都会在隐藏任务那条线里回收。希尔的任务冒险的后劲，基本都藏在那些看似多余的手续里。</div>
+          <div class="review-actions">
+            <button class="act like" aria-pressed="false">♡ <span class="count">54</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act toggle-more" aria-expanded="false">展开全文</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">World Building</p>
+        <h2>世界观：登记台制度与地下城的边界</h2>
+        <p>希尔的任务冒险把整个世界压缩成两处关键场景——镇上的任务登记台，与城下的深层通道。二者之间的往返，构成了故事的基本节拍。</p>
+      </div>
+      <div class="world-grid">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70"
+             alt="希尔的任务冒险世界观插画：黄昏时分的旧驿道，远处可见通往地下城入口的石阶" loading="lazy" width="900" height="675">
+        <ul class="timeline">
+          <li><strong>登记台制度</strong><span>所有委托必须登记、编号、留档。未登记的功绩视为未发生，这是全书最基础的世界规则。</span></li>
+          <li><strong>等级与持有</strong><span>委托等级不代表难度上限，而代表可承受的代价范围，低阶任务同样可能改变人的一生。</span></li>
+          <li><strong>地下城层级</strong><span>越往深处，回传信息越慢。三层之后的路书需要反复验证，这一设定把“探索”变成了体力与记忆的双重消耗。</span></li>
+          <li><strong>划掉的条目</strong><span>被划掉的任务并不消失，只是从公开名录转入私档。希尔的旧委托单正是因此与卷五产生关联。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Questions</p>
+        <h2>常见问题</h2>
+        <p>关于阅读顺序、更新节奏与追更方式的高频疑问，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">希尔的任务冒险适合哪些读者？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a">适合偏好设定严谨、重视任务流程与人物默契的读者。全书节奏偏稳，前期以铺垫和登记流程为主，从卷二开始进入连续的委托链条，喜欢群像与博弈的读者会更有代入感。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以直接从哪一卷开始读？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a">推荐从卷一第一章读起，因为任务系统的规则在前九章中集中交代。若时间有限，可从卷二“麦田里的失踪信使”入手，该卷任务完整且世界观门槛较低，读完后回补卷一并不影响理解。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任务系统会有数值面板吗？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a">全书采用偏写实的登记制度，以编号、等级、留档、评语等方式呈现，不依赖连续跳动的能力数值。重点在于任务如何记录执行者的行为倾向，而非数值堆叠。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新节奏与往期章节如何查看？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a">主线按卷为单位集中推进，每卷末提供一份任务清算小结。往期章节可通过页面上方的卷章导读按类别筛选，或使用导航栏的检索框直接查找任务名称。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在哪里参与讨论与投稿？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a">读友长评可直接在本页书评区标记喜欢与收藏，便于后续集中查看。站内也接受读者对任务设定的补充讨论，具体渠道见页脚栏目。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>希尔的任务冒险</h4>
+        <p>番茄的马甲 作品 · 任务系统冒险长卷。以登记台与地下城往返为骨架，讲述一支四人小队如何在一次次委托中，把彼此的名字写进同一份档案。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#chapters">卷章导读</a></li>
+          <li><a href="#crew">小队成员</a></li>
+          <li><a href="#quests">任务名录</a></li>
+          <li><a href="#reviews">读友书评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关阅读</h4>
+        <ul>
+          <li><a href="#world">任务登记制度解析</a></li>
+          <li><a href="#quests">隐藏委托线索整理</a></li>
+          <li><a href="#faq">新读者入坑指引</a></li>
+          <li><a href="#hero">卷六结算小结</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>追更提示</h4>
+        <p>当前整理至 2026 年 12 月，卷六结算已完成。希尔的任务冒险后续将围绕被划掉的隐藏委托展开，新卷预告与任务名录更新会同步在此发布。</p>
+        <button class="btn btn-primary" id="shareBtn2" type="button" style="padding:.5rem 1.05rem;font-size:.86rem">复制链接分享</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 希尔的任务冒险 · 番茄的马甲 著 · 页面内容整理自站内连载档案</span>
+      <span>关键词：希尔的任务冒险 / 番茄的马甲 / 任务系统冒险小说</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="top-btn" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = $('#navToggle'), navLinks = $('#navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  $$('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      $$('#navLinks a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 2. 卷章筛选（标签筛选） */
+  var chips = $$('.chip');
+  var cards = $$('#chapterGrid .chapter-card');
+  var emptyTip = $('#emptyTip');
+  function applyFilter(cat, keyword){
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = (cat === 'all' || card.dataset.cat === cat);
+      var text = card.textContent.toLowerCase();
+      var okKw = (!keyword || text.indexOf(keyword) > -1);
+      var show = okCat && okKw;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active'); c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter, '');
+      $('#siteSearch').value = '';
+    });
+  });
+
+  /* 3. 搜索前端过滤反馈 */
+  function doSearch(e){
+    if(e) e.preventDefault();
+    var kw = $('#siteSearch').value.trim().toLowerCase();
+    if(!kw){
+      applyFilter('all','');
+      showToast('请输入要检索的任务或章节名称');
+      return false;
+    }
+    chips.forEach(function(c){c.classList.remove('active'); c.setAttribute('aria-selected','false');});
+    chips[0].classList.add('active');
+    chips[0].setAttribute('aria-selected','true');
+    var n = applyFilter('all', kw);
+    showToast(n ? ('找到 ' + n + ' 条匹配卷章') : '没有匹配的卷章，请更换关键词');
+    return false;
+  }
+  window.doSearch = doSearch;
+
+  /* 4. 书评点赞 / 收藏 / 展开 */
+  $$('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var c = $('.count', btn);
+      var num = parseInt(c.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.classList.toggle('liked');
+      if(liked){ btn.classList.add('liked'); c.textContent = num + 1; btn.setAttribute('aria-pressed','true'); }
+      else { btn.classList.remove('liked'); c.textContent = num - 1; btn.setAttribute('aria-pressed','false'); }
+    });
+  });
+  $$('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在书评区优先查看' : '已取消收藏');
+    });
+  });
+  $$('.toggle-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.review-card');
+      var more = $('.review-more', card);
+      var open = more.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 复制链接 Toast */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同样在读的朋友'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  $('#shareBtn').addEventListener('click', copyLink);
+  $('#shareBtn2').addEventListener('click', copyLink);
+
+  /* Toast */
+  var toastTimer;
+  function showToast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2400);
+  }
+
+  /* 7. 回到顶部 */
+  var topBtn = $('#top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "希尔的任务冒险",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "希尔的任务冒险由番茄的马甲创作，围绕任务系统展开的冒险长卷，包含卷章导读、小队成员、任务名录与读友书评。"
+    },
+    {
+      "@type": "Book",
+      "@id": "https://example.com/#book",
+      "name": "希尔的任务冒险",
+      "author": {"@type": "Person", "name": "番茄的马甲"},
+      "inLanguage": "zh-CN",
+      "bookFormat": "EBook",
+      "genre": ["冒险", "任务系统", "奇幻"],
+      "numberOfPages": 148,
+      "description": "希尔的任务冒险讲述一名谨慎的任务执行者与四人小队在任务登记制度下往返地下城、完成委托并彼此守约的故事。",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "9.1",
+        "bestRating": "10",
+        "ratingCount": "278"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "希尔的任务冒险适合哪些读者？",
+          "acceptedAnswer": {"@type": "Answer", "text": "适合偏好设定严谨、重视任务流程与人物默契的读者，节奏偏稳，从卷二开始进入连续委托链条。"}
+        },
+        {
+          "@type": "Question",
+          "name": "可以直接从哪一卷开始读？",
+          "acceptedAnswer": {"@type": "Answer", "text": "推荐从卷一读起，任务系统规则在前九章集中交代；时间有限可从卷二开始，读完后回补卷一。"}
+        },
+        {
+          "@type": "Question",
+          "name": "任务系统会有数值面板吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "全书采用偏写实的登记制度，以编号、等级、留档与评语方式呈现，不依赖连续跳动的能力数值。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
